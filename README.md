@@ -22,7 +22,7 @@ self-contained binary that needs no asset files at run time.
 | Start  | Space / Enter | A |
 | Quit   | Esc | Start |
 
-Gamepad support is native-only; the in-browser build is keyboard-only.
+The gamepad works in the browser too: press one of its buttons once so the browser makes it available to the page. In the browser, Esc and Start don't quit; close the tab instead.
 
 **Playing on a non-US keyboard?** The game reads *physical key positions* (US QWERTY layout), not the printed letters — so on an AZERTY or QWERTZ keyboard a labelled key may sit somewhere else. Find each key on the picture below and press the same spot on your own board.
 
