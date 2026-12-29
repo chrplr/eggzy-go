@@ -9,6 +9,7 @@ import (
 	"fmt"
 	"sort"
 
+	"github.com/Zyko0/go-sdl3/sdl"
 	"github.com/chrplr/pgzgo"
 )
 
@@ -135,6 +136,15 @@ func main() {
 		Height: Height,
 		Images: imagesFS,
 		Audio:  audioFS,
+		// Shown on phones and tablets, in the browser build only.
+		Touch: &pgzgo.TouchControls{
+			Left: sdl.SCANCODE_LEFT, Right: sdl.SCANCODE_RIGHT,
+			Up: sdl.SCANCODE_UP, Down: sdl.SCANCODE_DOWN,
+			Buttons: []pgzgo.TouchButton{
+				{Label: "Jump", Key: sdl.SCANCODE_SPACE},
+				{Label: "Dash", Key: sdl.SCANCODE_Z},
+			},
+		},
 	})
 	if err != nil {
 		panic(err)
